@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Vision</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- ─── NAV ─── -->
+    <nav>
+        <a href="#accueil" class="logo"><span></span>AURA VISION</a>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+            <li><a href="#commander">Commander</a></li>
+        </ul>
+        <div class="nav-controls">
+            <div class="theme-toggle" title="Changer le thème">
+                <div class="dot dot-dark active" id="dot-dark" onclick="setTheme('dark')"></div>
+                <div class="dot dot-light" id="dot-light" onclick="setTheme('light')"></div>
+            </div>
+            <div class="burger" id="burger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#accueil" onclick="closeMenu()">Accueil</a>
+        <a href="#fonctionnalites" onclick="closeMenu()">Fonctionnalités</a>
+        <a href="#commander" onclick="closeMenu()">Commander</a>
+    </div>
+
+    <!-- ─── HERO ─── -->
+    <section id="accueil">
+        <div class="hero-text reveal">
+            <div class="hero-eyebrow">Nouvelle génération</div>
+            <h1 class="hero-title">
+                AURA VISION :
+                <span class="accent">L'AVENIR</span>
+                DEVANT VOS YEUX
+            </h1>
+            <p class="hero-desc">
+                Des lunettes AR de pointe qui fusionnent la réalité augmentée avec votre quotidien. Voir plus, vivre
+                mieux — dès maintenant.
+            </p>
+            <div class="cta-row">
+                <a href="#commander" class="btn-primary">Acheter</a>
+                <a href="#fonctionnalites" class="btn-outline">Découvrir</a>
+            </div>
+        </div>
+
+        <div class="hero-video-wrap scanline-wrap reveal">
+            <div class="video-corner vc-tl"></div>
+            <div class="video-corner vc-tr"></div>
+            <div class="video-corner vc-bl"></div>
+            <div class="video-corner vc-br"></div>
+            <video autoplay loop muted playsinline>
+                <source src="aura_showcase.mp4" type="video/mp4">
+            </video>
+            <div class="video-label">AURA_SHOWCASE_V2.MP4 — LIVE DEMO</div>
+        </div>
+    </section>
+
+    <!-- ─── FEATURES ─── -->
+    <section id="fonctionnalites">
+        <div class="section-header reveal">
+            <div class="section-label">Technologie</div>
+            <h2 class="section-title">FONCTIONNALITÉS</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card reveal">
+                <div class="card-num">01</div>
+                <span class="card-icon">🖥</span>
+                <div class="card-title">Écran HUD Intégré</div>
+                <p class="card-desc">Affichage tête haute 4K directement dans votre champ visuel. Interface
+                    contextuelle, navigation GPS, notifications en temps réel — tout s'affiche là où vous en avez
+                    besoin.</p>
+                <span class="card-tag">4K / 120Hz</span>
+            </div>
+            <div class="feature-card reveal">
+                <div class="card-num">02</div>
+                <span class="card-icon">📷</span>
+                <div class="card-title">Caméra HD</div>
+                <p class="card-desc">Capteur 48 MP avec stabilisation optique avancée. Capturez chaque instant en ultra
+                    haute définition, photos et vidéos 8K sans sortir votre téléphone.</p>
+                <span class="card-tag">48MP / 8K</span>
+            </div>
+            <div class="feature-card reveal">
+                <div class="card-num">03</div>
+                <span class="card-icon">🎧</span>
+                <div class="card-title">Audio Directionnel</div>
+                <p class="card-desc">Son spatial 3D qui s'adapte à votre environnement. Réduction de bruit active,
+                    appels cristallins, et immersion sonore totale sans écouteurs encombrants.</p>
+                <span class="card-tag">Spatial Audio</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── 3D MODEL ─── -->
+    <section id="model3d">
+        <div class="model-layout">
+            <div class="model-info reveal">
+                <div class="section-label">Modèle Interactif</div>
+                <h2 class="section-title">EXPLOREZ EN 3D</h2>
+                <div class="section-divider"></div>
+                <p class="model-desc">
+                    Faites pivoter le modèle 3D à 360° avec votre souris. Découvrez chaque détail de conception d'Aura
+                    Vision — de l'arc ultra-léger aux capteurs intégrés.
+                </p>
+                <div class="specs">
+                    <div class="spec-row">
+                        <span class="spec-key">Poids</span>
+                        <span class="spec-val">38g</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">Matériau</span>
+                        <span class="spec-val">Titane + Carbone</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">Autonomie</span>
+                        <span class="spec-val">18 heures</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-key">Connectivité</span>
+                        <span class="spec-val">Wi-Fi 6E / BT 5.3</span>
+                    </div>
+                </div>
+            </div>
+            <div id="canvas-wrap" class="reveal">
+                <canvas id="c3d"></canvas>
+                <div class="canvas-overlay"></div>
+                <div class="canvas-label">— MODÈLE 3D INTERACTIF —</div>
+                <div class="canvas-drag-hint">✦ FAITES GLISSER POUR PIVOTER ✦</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── ORDER ─── -->
+    <section id="commander">
+        <div class="order-eyebrow reveal">Disponible maintenant</div>
+        <h2 class="order-title reveal">COMMANDEZ<br>AURA VISION</h2>
+        <p class="order-desc reveal">Soyez parmi les premiers à vivre l'avenir de la réalité augmentée. Livraison
+            mondiale sous 7 jours ouvrés.</p>
+        <div class="price-tag reveal">799 <small>EUR</small></div>
+        <div class="reveal">
+            <a href="#" class="btn-primary" style="font-size:0.85rem;padding:18px 50px;">Acheter Maintenant</a>
+            <a href="https://www.figma.com/design/EAF6ZODWaJWs4foulxS1Rn/Sans-titre?node-id=0-1&t=4mDexqJm8GIIivrf-1"
+                target="_blank" class="btn-outline"
+                style="font-size:0.85rem; padding:18px 50px; border-color: #a259ff; color: #a259ff; text-decoration: none;">Voir
+                Figma</a>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+        <div class="footer-logo">AURA VISION</div>
+        <div class="footer-text">© 2026 AURA VISION TECHNOLOGIES. TOUS DROITS RÉSERVÉS.</div>
+    </footer>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
